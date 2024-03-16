@@ -1,6 +1,6 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Spencer Manning's contribution to the AESD Final Project final-project-spencermanning
 
 # Video Outline
 See <TODO: insert link to video>
