@@ -6,6 +6,8 @@ Include at least one block diagram showing all hardware components and interacti
 
 My goals for this project are to create a custom-made Yocto Linux distribution for a Raspberry Pi and utilize an OLED screen to display written numbers. I am motivated by the desire to learn more about embedded systems, Linux kernel customization, and graphical user interfaces on resource-constrained devices. By building a custom distribution, I aim to gain a deeper understanding of the build process, package management, and device driver integration. Additionally, I am excited to explore the capabilities of the OLED screen and develop applications that can effectively display written numbers, potentially for use in educational or informational contexts.
 
+I will first test out the functionality of the linux image on my local Qemu instance (step 1 shown below) and then will put the final image on the hardware (step 2 below).
+
 ## Block Diagram
 ![Block Diagram](ProjectBlockDiagram.png "Block Diagram")
 
