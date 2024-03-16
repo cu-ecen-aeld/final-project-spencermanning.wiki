@@ -42,4 +42,4 @@ TBD: Fill in this section for group projects, delete it for individual projects
 TBD: list members.  List high level role in the project for each member
 
 # Schedule Page
-[Link](https://github.com/users/spencermanning/projects/3/views/1?groupedBy%5BcolumnId%5D=84441022)
+[Schedule page](https://github.com/users/spencermanning/projects/3/views/1?groupedBy%5BcolumnId%5D=84441022)
