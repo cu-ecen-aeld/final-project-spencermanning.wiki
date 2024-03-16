@@ -10,8 +10,9 @@ I will first test out the functionality of the linux image on my local Qemu inst
 I will use Yocto for my final project.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-I plan to use a Raspberry Pi 4 Model B as my hardware platform. 
+I plan to use a Raspberry Pi 4 Model B as my hardware platform.
+For reference, here is the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms) 
+
 ## Relevant Links
 * [Basic image for Raspberry Pi page for reference](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi) 
 * [OLED Libraries](https://www.arduinolibraries.info/libraries/oled-ssd1306-sh1106)
