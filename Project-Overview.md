@@ -4,9 +4,12 @@ TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
+My goals for this project are to create a custom-made Yocto Linux distribution for a Raspberry Pi and utilize an OLED screen to display written numbers. I am motivated by the desire to learn more about embedded systems, Linux kernel customization, and graphical user interfaces on resource-constrained devices. By building a custom distribution, I aim to gain a deeper understanding of the build process, package management, and device driver integration. Additionally, I am excited to explore the capabilities of the OLED screen and develop applications that can effectively display written numbers, potentially for use in educational or informational contexts.
+
+## Block Diagram
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+I will use Yocto for my final project.
 
 # Hardware Platform
 TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
