@@ -1,5 +1,5 @@
 # Overview
-My goals for this project are to create a custom-made Yocto Linux distribution for a Raspberry Pi and utilize an OLED screen to display written numbers. I am motivated by the desire to learn more about embedded systems, Linux kernel customization, and graphical user interfaces on resource-constrained devices. By building a custom distribution, I aim to gain a deeper understanding of the build process, package management, and device driver integration. Additionally, I am excited to explore the capabilities of the OLED screen and develop applications that can effectively display written numbers, potentially for use in educational or informational contexts.
+My goals for this project are to create a custom-made Yocto Linux distribution for a Raspberry Pi and utilize an OLED screen to display written numbers written to the kernel driver. I am motivated by the desire to learn more about embedded systems, Linux kernel customization, and graphical user interfaces on resource-constrained devices. By building a custom distribution, I aim to gain a deeper understanding of the build process, package management, and device driver integration. Additionally, I am excited to explore the capabilities of the OLED screen and develop applications that can effectively display written numbers, potentially for use in educational or informational contexts.
 
 I will first test out the functionality of the linux image on my local Qemu instance (step 1 shown below) and then will put the final image on the hardware (step 2 below).
 
@@ -10,7 +10,7 @@ I will first test out the functionality of the linux image on my local Qemu inst
 I will use Yocto for my final project.
 
 # Hardware Platform
-I plan to use a Raspberry Pi 4 Model B as my hardware platform.
+I plan to use a Raspberry Pi 3 Model B as my hardware platform.
 For reference, here is the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms) 
 
 ## Relevant Links
@@ -30,7 +30,7 @@ I will probably use the aesdchar component as a base for my project. I will use 
 I will be learning how to write and apply Kernel code for a module to write output to an OLEN screen. And applying it to a Raspberry Pi will also be new. In fact, putting code on any hardware was not covered in class so it all will be new. 
 
 # Shared Material
-I will be attempting to use the Qemu principels from class to emulate the Raspberry Pi image before actually putting it on the hardware. This will prevent me from having to repeatedly connect and disconnect the SD card each time I make a minor change to the linux distribution. 
+I will be attempting to use the Qemu principles from class to emulate the Raspberry Pi image before actually putting it on the hardware. This will prevent me from having to repeatedly connect and disconnect the SD card each time I make a minor change to the linux distribution. 
 
 # Source Code Organization
 Yocto Repository will be hosted [here](https://github.com/cu-ecen-aeld/final-project-spencermanning)
