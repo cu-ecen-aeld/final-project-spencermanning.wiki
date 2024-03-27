@@ -10,7 +10,7 @@ I will first test out the functionality of the linux image on my local Qemu inst
 I will use Yocto for my final project.
 
 # Hardware Platform
-I plan to use a Raspberry Pi 4 Model B as my hardware platform.
+I plan to use a Raspberry Pi 3 Model B as my hardware platform.
 For reference, here is the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms) 
 
 ## Relevant Links
