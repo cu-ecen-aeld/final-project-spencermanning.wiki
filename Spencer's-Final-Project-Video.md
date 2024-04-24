@@ -3,7 +3,7 @@
 This page provide's an overview of Spencer Manning's contribution to the AESD Final Project final-project-spencermanning
 
 # Video Outline
-See <TODO: insert link to video>
+See [Video Link](https://drive.google.com/file/d/1amnUdJr_8Ik9QVCsjgMqQaYNn7cp7YcO/view?usp=sharing)
 
 The video demonstrates:
 * Setup of widget X
