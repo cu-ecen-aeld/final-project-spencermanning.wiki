@@ -6,7 +6,7 @@ This page provide's an overview of my final project: AESD Final Project final-pr
 See [Video Link](https://drive.google.com/file/d/1amnUdJr_8Ik9QVCsjgMqQaYNn7cp7YcO/view?usp=sharing)
 
 The video demonstrates:
-* Setup of OLED screen with Raspberry Pi
+* Talking with the OLED screen on Raspberry Pi
 * Running of oled program through Raspberry Pi
 * Shows the feature of talking to the Raspberry Pi through I2C with the Yocto build
 
