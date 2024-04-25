@@ -22,6 +22,5 @@ My most difficult challenge when implementing this project were:
 The most important topics I learned from this project were:
 * Buy more components than is needed when depending on it for the main project setup. Just in case one gets burnt out or broken.
 * Make sure to read through the documentation or a tutorial of how a component works to understand it's fundamentals.
-* ChatGPT is my friend
 
 
