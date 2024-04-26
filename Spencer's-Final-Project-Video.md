@@ -3,7 +3,7 @@
 This page provide's an overview of my final project: AESD Final Project final-project-spencermanning
 
 # Video Outline
-See [Video Link](https://drive.google.com/file/d/1amnUdJr_8Ik9QVCsjgMqQaYNn7cp7YcO/view?usp=sharing)
+See [Video Link](https://drive.google.com/file/d/1tuj5vArwjNiYm2OaCryc6XJgfYEh6JR4/view?usp=sharing)
 
 The video demonstrates:
 * Talking with the OLED screen on Raspberry Pi
